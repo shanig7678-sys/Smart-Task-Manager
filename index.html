@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="hd-data">
+            Stay organized, stay productive
+        </div>
+        <h2>
+            <a href="#" tabindex="-1"><span class="multi-clr-1">Smart Task</span> Manager</a>
+        </h2>
+        <p class="hd-para">
+            Organize your day with elegance. Simple,<br> beautiful, effective.
+        </p>
+    </header>
+    <main>
+        <section>
+            <div class="container">
+                <div class="inputfield">
+                    <input type="text" placeholder="Enter your task" tabindex="0" id="dataenter">
+                    <button type="submit" class="addtask"><span>+</span> &nbsp; Add Task</button>
+                </div>
+            </div>
+            <div class="btn">
+                <button class="task-btn" id="all">All</button>
+                <button class="task-btn" id="active">Active</button>
+                <button class="task-btn" id="completed">Completed</button>
+            </div>
+            <ul class="tasklist"></ul>
+        </section>
+    </main>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
